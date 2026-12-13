@@ -9,7 +9,7 @@ Nesayo itself is not open source. The free files in this account are, and they w
 - GST invoices, with more than 2.5 lakh medicines pre-loaded with GST and HSN, so there is no item master to type.
 - The earliest-expiring batch is picked at billing (FEFO), and expired stock is blocked. A pack printed EXP 08/2026 stays sellable through 31 August 2026 (Drugs and Cosmetics Rules, Rule 96: expiry "shall mean that the drug is recommended till the last day of the month").
 - Schedule H1 sales are logged at billing: patient, doctor, the doctor's address or clinic, medicine and quantity.
-- If the internet drops during the day, the billing counter keeps saving bills on your phone or PC and sends them when the connection is back (open the billing page once while online first).
+- If the internet drops during the day, the billing counter keeps saving bills on your phone or PC and sends them when the connection is back (open the billing page once while online first). A bill with loose tablets needs a connection.
 
 ## Where it may not fit
 
