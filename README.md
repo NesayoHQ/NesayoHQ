@@ -1,29 +1,33 @@
-# Nesayo: free billing software for medical stores in India
+# Expiry-return list banani hai? Excel worksheet yahan se download karein.
 
-Nesayo is billing, stock and compliance software for Indian retail pharmacies (medical stores and chemists). It runs in the browser on any phone or computer. Billing is free forever. Start free. No card, no automatic charge.
+**[Excel worksheet download karein (.xlsx)](https://github.com/NesayoHQ/pharmacy-expiry-return-worksheet/raw/main/expiry_return_worksheet_hi_en.xlsx?src=github)**
 
-Nesayo itself is not open source. The free files in this account are, and they work without Nesayo.
+![Expiry-return worksheet ka sample; rows kalpanik hain, kisi dukaan ka asli stock nahi](https://raw.githubusercontent.com/NesayoHQ/pharmacy-expiry-return-worksheet/main/preview-sample.png?src=github)
 
-## What a medical store gets at the billing counter
+Yeh banaye hue sample rows hain. Preview mein days-left, yaani expiry tak bache din, **13 December 2026** ke hisaab se hain. Inhe aaj ki ginti na samjhein.
 
-- GST invoices, with more than 2.5 lakh medicines pre-loaded with GST and HSN, so there is no item master to type.
-- The earliest-expiring batch is picked at billing (FEFO), and expired stock is blocked. A pack printed EXP 08/2026 stays sellable through 31 August 2026 (Drugs and Cosmetics Rules, Rule 96: expiry "shall mean that the drug is recommended till the last day of the month").
-- Schedule H1 sales are logged at billing: patient, doctor, the doctor's address or clinic, medicine and quantity.
-- If the internet drops during the day, the billing counter keeps saving bills on your phone or PC and sends them when the connection is back (open the billing page once while online first). A bill with loose tablets needs a connection.
+## Dukaan ki list bharne se pehle ek row check karein
 
-## Where it may not fit
+1. Download ki hui worksheet ki ek copy kholein. [Check karne ke steps](https://github.com/NesayoHQ/pharmacy-expiry-return-worksheet/blob/main/TESTED.md?src=github) follow karein.
+2. Days-left check karte waqt, ginti kis tareekh se ho rahi hai aur expiry ki tareekh kya hai, dono likh lein. Inke beech ke din khud ginein.
+3. Apni ginti ko sheet ke days-left se milayein. Dono mein wahi tareekhein use honi chahiye; purane preview ka number seedha na milayein.
 
-- No e-invoice (IRN) or e-way bill yet.
-- No Play Store app: it installs from the browser on Android and PC.
-- Support is on WhatsApp and email; there is no dealer network.
+<details>
+<summary>Result alag aaye? Correction batana optional hai.</summary>
 
-## Look before you sign up
+GitHub issue public hota hai. Patient, supplier ya shop ki details share na karein. Sirf banaye hue sample se farq dikhayein.
 
-Sample pharmacy, no signup: https://nesayo.com/demo?utm_source=github&utm_medium=profile&utm_campaign=github_profile&utm_content=profile-readme-v1&src=github
+[Correction report kholein](https://github.com/NesayoHQ/pharmacy-expiry-return-worksheet/issues/new?title=Expiry%20return%20worksheet%3A%20correction&src=github) aur likhein:
 
-## Free files from Team Nesayo (open, no signup)
+- Spreadsheet app aur version
+- Aapne kya type kiya
+- Sheet ne kya dikhaya
+- Aapke hisaab se kya dikhna chahiye tha
 
-- [pharmacy-register-templates](https://github.com/NesayoHQ/pharmacy-register-templates): expiry, Schedule H1 and purchase register files in Excel and CSV. The expiry workbook's month-end formula was checked in LibreOffice Calc ([TESTED.md](https://github.com/NesayoHQ/pharmacy-register-templates/blob/main/TESTED.md)).
-- [medical-store-resources-india](https://github.com/NesayoHQ/medical-store-resources-india): a dated, checked list of free resources for medical stores.
+</details>
+
+## Nesayo ke baare mein
+
+Nesayo Indian retail pharmacies ke liye billing, stock aur compliance software hai.
 
 Team Nesayo · hello@nesayo.com · https://nesayo.com
